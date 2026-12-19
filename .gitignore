@@ -1,0 +1,17 @@
+# Environment
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data ar model kokhono git-e jabe na
+data/
+models/
+mlruns/
+*.parquet
+*.pkl
+
+# Secret
+.env
+*.pem
+*.key
